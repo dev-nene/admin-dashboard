@@ -106,6 +106,69 @@ svg {
 .sidebar {
   grid-row: 1 / -1;
   grid-column: 1;
+  background-color: #1992d4;
+  color: #fefffe;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+
+  gap: 42px;
+
+  svg {
+    filter: invert(1);
+  }
+}
+
+.sidebar__heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  cursor: pointer;
+}
+
+.sidebar__heading svg {
+  width: 50px;
+}
+
+.sidebar__heading h2 {
+  font-size: 1.75rem;
+}
+
+.sidebar__nav,
+.sidebar__nav ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  margin-bottom: 48px;
+}
+
+
+.sidebar__nav ul li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+  cursor: pointer;
+}
+
+.sidebar__nav {
+  align-content: center;
+}
+
+.sidebar__nav svg {
+  width: 30px;
+  display: inline-block;
+}
+
+.sidebar__nav ul {
+  list-style: none;
+  width: 150px;
 }
 
 /* MAIN */
